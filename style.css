@@ -1,0 +1,284 @@
+html {
+    scroll-behavior: smooth;
+
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #F6F0EB;
+    padding: 0%;
+    margin: 0%;
+}
+
+header {
+    background-color: #ffffff46;
+    max-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* position: fixed; */
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(18px);
+}
+
+.logo img {
+    width: 70px;
+    margin-left: 2rem;
+    cursor: pointer;
+}
+
+ul {
+    /* background-color: #ffffff7e; */
+    display: flex;
+    margin-right: -3rem;
+}
+
+ul img {
+    /* width: 20px; */
+    height: 15px;
+    position: absolute;
+    /* right: 0px; */
+    top: 15px;
+    right: 20px;
+    cursor: pointer;
+    display: none;
+}
+
+ul li {
+    list-style: none;
+    margin-right: 2.5rem;
+}
+
+li a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.barLogo img {
+    width: 40px;
+    cursor: pointer;
+    margin-right: 2rem;
+    display: none;
+    /* padding: 200px 200px; */
+    /* background-color: #00000056; */
+    /* visibility: hidden; */
+}
+
+.section-1 {
+    /* margin-inline: auto;     */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.section-1 img {
+    width: 77%;
+    margin-top: 3rem;
+}
+
+.section-1 p {
+    font-size: 1.1rem;
+}
+
+.S-2,
+.S-3,
+.S-4,
+.S-5,
+.S-6 {
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    max-height: 120vh;
+    width: 100%;
+}
+
+.S-2,
+.S-3,
+.S-4,
+.S-5,
+.S-6 h1 {
+    font-size: 1.5rem;
+    margin-top: 2rem;
+}
+
+.S-6 h1 {
+    font-size: 2rem;
+
+}
+
+
+.S-2 img {
+    width: 60%;
+}
+
+.S-3 img {
+    width: 60%;
+}
+
+.S-4 img {
+    width: 60%;
+}
+
+.S-5 img {
+    width: 60%;
+}
+
+.S-6 img {
+    width: 60%;
+}
+
+footer {
+    height: 350px;
+    background-color: rgba(0, 255, 255, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+footer a {
+    /* text-decoration: none; */
+    margin-bottom: 2.2rem;
+    font-size: 1.5rem;
+    color: #000;
+}
+
+footer p {
+    opacity: .8;
+}
+
+/* 
+.BarCon{
+    background-color: blueviolet;
+    width: 100px;
+    height: 100px;
+    margin-right: 2rem;
+    display: flex;
+    justify-content: center;
+    margin-inline: auto;
+    align-items: center;
+    border-bottom-left-radius: 50%;
+} */
+
+
+
+/* @media */
+/* @media */
+/* @media */
+/* @media */
+/* @media */
+/* @media */
+/* @media */
+/* @media */
+/* @media */
+/* @media */
+/* @media */
+
+@media(max-width:1144px) {
+    header ul {
+        width: max-content;
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        right: 1rem;
+        top: 2rem;
+        backdrop-filter: blur(18px);
+        background-color: #ffffffa1;
+        padding: 3px 50px 15px 10px;
+        margin: 0%;
+
+    }
+    .manue-open{
+        display: none;
+    }
+    .Menu{
+        display: block;
+    }.Menu2{
+        display: block;
+    }
+    ul li {
+        margin: 15px 20px;
+        margin-right: 0;
+        font-size: 1rem;
+    }
+
+    ul img {
+        display: block;
+    }
+
+    .barLogo img {
+        display: block;
+    }
+
+    .S-2 img {
+        width: 66%;
+    }
+
+    .S-3 img {
+        width: 66%;
+    }
+
+    .S-4 img {
+        width: 66%;
+    }
+
+    .S-5 img {
+        width: 66%;
+    }
+
+    .S-6 img {
+        width: 66%;
+    }
+
+    .S-2,
+    .S-3,
+    .S-4,
+    .S-5,
+    .S-6 h1 {
+        font-size: 0.88rem;
+        margin-top: 2rem;
+    }
+
+}
+
+@media(max-width:890px) {
+
+    .S-2 img {
+        width: 79%;
+    }
+
+    .S-3 img {
+        width: 79%;
+    }
+
+    .S-4 img {
+        width: 79%;
+    }
+
+    .S-5 img {
+        width: 79%;
+    }
+
+    .S-6 img {
+        width: 79%;
+    }
+
+    .logo img {
+        width: 50px;
+    }
+
+    .section-1 img {
+        width: 85%;
+        margin-top: 3rem;
+    }
+}
